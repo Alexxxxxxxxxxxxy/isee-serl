@@ -1,0 +1,11 @@
+numpy>=1.24
+torch>=2.1
+opencv-python>=4.8
+gymnasium>=0.29
+dm-env>=1.6
+tqdm>=4.66
+pyspacemouse>=1.1
+pyrealsense2>=2.54
+
+# Optional / environment-specific:
+# piper_sdk is typically provided as a local package by the Piper hardware vendor.
